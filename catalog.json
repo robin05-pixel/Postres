@@ -1,0 +1,80 @@
+{
+ "brand": "Postres",
+ "tagline": "Porciones individuales, listas para llevar",
+ "currency": "$",
+ "note": "",
+ "whatsapp": "",
+ "theme": "",
+ "items": [
+  {
+   "id": "arequipe",
+   "name": "Arequipe",
+   "desc": "Capas cremosas de arequipe con hilos de caramelo por encima.",
+   "price": 8000,
+   "color": "#9d501a",
+   "off": false,
+   "hidden": false,
+   "img": "img/arequipe.jpg"
+  },
+  {
+   "id": "fresa",
+   "name": "Fresa",
+   "desc": "Crema suave de vainilla coronada con fresas frescas.",
+   "price": 8000,
+   "color": "#fb639b",
+   "off": false,
+   "hidden": false,
+   "img": "img/fresa.jpg"
+  },
+  {
+   "id": "maracuya",
+   "name": "Maracuyá",
+   "desc": "Base cremosa con salsa de maracuyá y sus semillas.",
+   "price": 8000,
+   "color": "#fdc860",
+   "off": false,
+   "hidden": false,
+   "img": "img/maracuya.jpg"
+  },
+  {
+   "id": "milo",
+   "name": "Milo",
+   "desc": "Crema de Milo con galletas de chocolate.",
+   "price": 8000,
+   "color": "#cb9b76",
+   "off": false,
+   "hidden": false,
+   "img": "img/milo.jpg"
+  },
+  {
+   "id": "cafe",
+   "name": "Café",
+   "desc": "Crema de café galletas de chocolate.",
+   "price": 8000,
+   "color": "#8d4d2a",
+   "off": false,
+   "hidden": false,
+   "img": "img/cafe.jpg"
+  },
+  {
+   "id": "tresleches",
+   "name": "Tres leches",
+   "desc": "Clásico tres leches con toque de canela.",
+   "price": 8000,
+   "color": "#e6c5a4",
+   "off": false,
+   "hidden": false,
+   "img": "img/tresleches.jpg"
+  },
+  {
+   "id": "limon",
+   "name": "Limón",
+   "desc": "Crema fresca de limón con galletitas de limón.",
+   "price": 8000,
+   "color": "#fee69d",
+   "off": false,
+   "hidden": false,
+   "img": "img/limon.jpg"
+  }
+ ]
+}
